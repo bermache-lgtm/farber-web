@@ -1,0 +1,603 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multiservicios Farber · Seguridad, electricidad y mantenimiento</title>
+<meta name="description" content="Multiservicios Farber: sistemas contra incendio (NFPA 72, certificados INDECI), instalaciones eléctricas, cámaras de seguridad, cableado estructurado, aire acondicionado y mantenimiento integral para empresas en Perú.">
+<meta property="og:title" content="Multiservicios Farber">
+<meta property="og:description" content="Seguridad, electricidad y mantenimiento para tu empresa. +13 años de experiencia.">
+<meta property="og:image" content="img/compartir.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1D2427">
+<link rel="icon" type="image/png" href="img/isotipo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap">
+<style>
+body{margin:0;background:#FFFFFF}
+html{scroll-behavior:smooth}
+a{color:#14787C}a:hover{color:#1D2427}
+input,select,textarea,button{font:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid #5EC1C4;outline-offset:1px}
+@keyframes fbFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes fbSpin{to{transform:rotate(360deg)}}
+@keyframes fbMarquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes fbPulse{0%{box-shadow:0 0 0 0 rgba(94,193,196,.65)}70%{box-shadow:0 0 0 18px rgba(94,193,196,0)}100%{box-shadow:0 0 0 0 rgba(94,193,196,0)}}
+@keyframes fbRise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.fb-float{animation:fbFloat 5s ease-in-out infinite}
+.fb-float-2{animation:fbFloat 6s ease-in-out -2s infinite}
+.fb-spin{animation:fbSpin 40s linear infinite}
+.fb-track{display:flex;width:max-content;animation:fbMarquee 45s linear infinite}
+.fb-marquee:hover .fb-track{animation-play-state:paused}
+.fb-pulse{animation:fbPulse 2.2s infinite}
+.fb-rise{animation:fbRise .9s ease-out both}
+.fb-rise-2{animation:fbRise .9s ease-out .15s both}
+.fb-rise-3{animation:fbRise .9s ease-out .3s both}
+.fb-card{transition:transform .25s ease,box-shadow .25s ease}
+.fb-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(29,36,39,.14)}
+.fb-zoom img{transition:transform .6s ease}
+.fb-zoom:hover img{transform:scale(1.07)}
+.fb-btn{transition:transform .2s ease,filter .2s ease}
+.fb-btn:hover{transform:translateY(-2px);filter:brightness(1.05)}
+.fb-burger{display:none}
+@media (max-width: 900px){
+.fb-links,.fb-nav-cta{display:none !important}
+.fb-burger{display:flex !important}
+}
+@media (min-width: 901px){.fb-mobile-menu{display:none !important}}
+@media (max-width: 640px){
+.fb-sec{padding-top:72px !important;padding-bottom:72px !important}
+.fb-hero{padding-top:12px !important;padding-bottom:84px !important;gap:56px !important}
+.fb-ctas a{flex:1 1 100%;justify-content:center}
+.fb-stats{grid-template-columns:repeat(2,minmax(0,1fr)) !important;margin-top:64px !important;gap:24px 16px !important}
+.fb-num{font-size:34px !important}
+.fb-filters{flex-wrap:nowrap !important;overflow-x:auto;margin-left:-24px;margin-right:-24px;padding:0 24px 6px;scrollbar-width:none}
+.fb-filters button{flex-shrink:0}
+.fb-gal{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:10px !important}
+.fb-gal figure{aspect-ratio:3 / 4 !important;border-radius:16px 16px 16px 0 !important}
+.fb-gal figcaption{left:6px !important;right:6px !important;bottom:6px !important;padding:8px 10px !important;border-radius:10px 10px 10px 0 !important}
+.fb-gal figcaption span:first-child{display:none}
+.fb-gal figcaption span:last-child{font-size:12.5px !important;line-height:1.25}
+.fb-form{padding:28px 20px !important}
+}
+@media (prefers-reduced-motion: reduce){.fb-float,.fb-float-2,.fb-spin,.fb-track,.fb-pulse,.fb-rise,.fb-rise-2,.fb-rise-3{animation:none}}
+
+[hidden]{display:none!important}
+.fb-filter{min-height:44px;padding:10px 20px;border-radius:999px;border:2px solid #DCE1EB;background:#FFFFFF;color:#1D2427;font-size:14px;font-weight:700;cursor:pointer}
+.fb-filter.is-active{border-color:#1D2427;background:#1D2427;color:#FFFFFF}
+.fb-faq summary{list-style:none}
+.fb-faq summary::-webkit-details-marker{display:none}
+.fb-sign{width:34px;height:34px;flex-shrink:0;border-radius:50%;background:#EAF7F7;color:#14787C;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:700}
+.fb-sign::after{content:"+"}
+.fb-faq[open] .fb-sign::after{content:"\2212"}
+</style>
+</head>
+<body>
+<div style="font-family: 'Manrope', sans-serif; color: #1F2937; background: #FFFFFF; overflow-x: hidden; position: relative">
+
+  <!-- ===== CABECERA + HERO ===== -->
+  <header id="inicio" style="background: #1D2427; color: #FFFFFF; position: relative; overflow: hidden">
+    <div style="position: absolute; right: -180px; top: -180px; width: 520px; height: 520px; border-radius: 50%; background: #262F33"></div>
+    <div style="position: absolute; left: -140px; bottom: -200px; width: 460px; height: 460px; border-radius: 50%; border: 2px solid rgba(94,193,196,0.18)"></div>
+
+    <nav aria-label="Principal" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 22px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 28px">
+      <a href="#inicio" aria-label="Farber, inicio" style="display: flex"><img src="img/logo-blanco.png" alt="Farber Multiservicios" style="width: 92px; height: auto; display: block"></a>
+      <div class="fb-links" style="display: flex; flex-wrap: wrap; gap: 8px 26px; align-items: center">
+        <a href="#nosotros" style="color: #D2DADC; text-decoration: none; font-size: 14px; font-weight: 600; padding: 10px 0">Nosotros</a>
+        <a href="#servicios" style="color: #D2DADC; text-decoration: none; font-size: 14px; font-weight: 600; padding: 10px 0">Servicios</a>
+        <a href="#contra-incendio" style="color: #D2DADC; text-decoration: none; font-size: 14px; font-weight: 600; padding: 10px 0">Contra incendio</a>
+        <a href="#proyectos" style="color: #D2DADC; text-decoration: none; font-size: 14px; font-weight: 600; padding: 10px 0">Proyectos</a>
+        <a href="#clientes" style="color: #D2DADC; text-decoration: none; font-size: 14px; font-weight: 600; padding: 10px 0">Clientes</a>
+        <a href="#preguntas" style="color: #D2DADC; text-decoration: none; font-size: 14px; font-weight: 600; padding: 10px 0">Preguntas</a>
+      </div>
+      <a class="fb-btn fb-nav-cta" href="#contacto" style="display: inline-flex; align-items: center; gap: 8px; padding: 13px 22px; border-radius: 999px; background: #5EC1C4; color: #1D2427; text-decoration: none; font-size: 14px; font-weight: 800">Cotizar ahora</a>
+      <button class="fb-burger" type="button" id="fb-burger" aria-expanded="false" aria-controls="fb-menu" aria-label="Abrir menú" style="width: 48px; height: 48px; border-radius: 14px 14px 14px 0; border: 0; background: #262F33; color: #FFFFFF; align-items: center; justify-content: center; cursor: pointer">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg>
+      </button>
+    </nav>
+    
+      <div id="fb-menu" hidden class="fb-mobile-menu" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 0 24px 24px; box-sizing: border-box; display: flex; flex-direction: column">
+        <a href="#nosotros" style="color: #FFFFFF; text-decoration: none; font-family: 'Sora', sans-serif; font-size: 18px; font-weight: 700; padding: 14px 0; border-bottom: 1px solid #2C3539">Nosotros</a>
+        <a href="#servicios" style="color: #FFFFFF; text-decoration: none; font-family: 'Sora', sans-serif; font-size: 18px; font-weight: 700; padding: 14px 0; border-bottom: 1px solid #2C3539">Servicios</a>
+        <a href="#contra-incendio" style="color: #FFFFFF; text-decoration: none; font-family: 'Sora', sans-serif; font-size: 18px; font-weight: 700; padding: 14px 0; border-bottom: 1px solid #2C3539">Contra incendio</a>
+        <a href="#proyectos" style="color: #FFFFFF; text-decoration: none; font-family: 'Sora', sans-serif; font-size: 18px; font-weight: 700; padding: 14px 0; border-bottom: 1px solid #2C3539">Proyectos</a>
+        <a href="#clientes" style="color: #FFFFFF; text-decoration: none; font-family: 'Sora', sans-serif; font-size: 18px; font-weight: 700; padding: 14px 0; border-bottom: 1px solid #2C3539">Clientes</a>
+        <a href="#preguntas" style="color: #FFFFFF; text-decoration: none; font-family: 'Sora', sans-serif; font-size: 18px; font-weight: 700; padding: 14px 0; border-bottom: 1px solid #2C3539">Preguntas frecuentes</a>
+        <a class="fb-btn" href="#contacto" style="margin-top: 18px; display: flex; justify-content: center; padding: 15px; border-radius: 16px 16px 16px 0; background: #5EC1C4; color: #1D2427; text-decoration: none; font-size: 16px; font-weight: 800">Cotizar ahora</a>
+      </div>
+    
+
+    <div class="fb-hero" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 28px 24px 96px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 64px; align-items: center">
+      <div class="fb-rise" style="display: flex; flex-direction: column; gap: 24px">
+        <span style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px 8px 8px; border-radius: 999px; background: rgba(94,193,196,0.14); color: #5EC1C4; font-size: 13px; font-weight: 700">
+          <span style="padding: 4px 10px; border-radius: 999px; background: #5EC1C4; color: #1D2427; font-weight: 800">+13 años</span>
+          protegiendo empresas peruanas
+        </span>
+        <h1 style="margin: 0; font-family: 'Sora', sans-serif; font-weight: 800; font-size: clamp(36px, 4.4vw, 60px); line-height: 1.05; letter-spacing: -1.5px; text-wrap: balance"><span style="color: #5EC1C4">Seguridad</span>, electricidad y mantenimiento para tu empresa</h1>
+        <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #C3CDD0; max-width: 540px">Diseñamos, instalamos y mantenemos sistemas contra incendio, instalaciones eléctricas, cámaras de seguridad y más. Un solo aliado técnico, con personal calificado y bajo norma.</p>
+        <div class="fb-ctas" style="display: flex; flex-wrap: wrap; gap: 12px">
+          <a class="fb-btn" href="#contacto" style="display: inline-flex; align-items: center; gap: 10px; padding: 16px 26px; border-radius: 16px 16px 16px 0; background: #5EC1C4; color: #1D2427; text-decoration: none; font-size: 16px; font-weight: 800">
+            Solicitar cotización
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+          </a>
+          <a class="fb-btn" href="https://wa.me/51980133011?text=Hola%20Farber%2C%20quisiera%20una%20cotizaci%C3%B3n" style="display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px; border-radius: 16px 16px 16px 0; border: 2px solid rgba(255,255,255,0.35); color: #FFFFFF; text-decoration: none; font-size: 16px; font-weight: 700">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"></path></svg>
+            Escríbenos por WhatsApp
+          </a>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px 22px; padding-top: 8px">
+          <span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: #D2DADC"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5EC1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg>Diseño bajo NFPA 72</span>
+          <span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: #D2DADC"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5EC1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg>Certificados INDECI</span>
+          <span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: #D2DADC"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5EC1C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg>Atención a nivel nacional</span>
+        </div>
+      </div>
+
+      <div class="fb-rise-2" style="position: relative; width: 100%; max-width: 430px; margin: 0 auto; aspect-ratio: 1 / 1.06">
+        <div class="fb-spin" style="position: absolute; inset: -22px; border-radius: 50%; border: 2px dashed rgba(94,193,196,0.55)"></div>
+        <div style="position: absolute; inset: 0; border-radius: 50% 50% 50% 0; overflow: hidden; background: #283236">
+          <img src="img/supervision.webp" alt="Supervisor revisando un trabajo con técnicos de Farber en una oficina" style="width: 100%; height: 100%; object-fit: cover; object-position: 46% 50%; display: block">
+        </div>
+        <div class="fb-float-2" style="position: absolute; right: -8px; top: 24px; background: #5EC1C4; color: #1D2427; border-radius: 20px 20px 20px 0; padding: 14px 20px; display: flex; flex-direction: column; box-shadow: 0 16px 36px rgba(0,0,0,0.25)">
+          <span style="font-family: 'Sora', sans-serif; font-size: 34px; font-weight: 800; line-height: 1">+13</span>
+          <span style="font-size: 12px; font-weight: 800; letter-spacing: 1px">AÑOS DE EXPERIENCIA</span>
+        </div>
+        <div class="fb-float" style="position: absolute; left: -14px; bottom: 56px; background: #FFFFFF; color: #1D2427; border-radius: 20px 20px 20px 0; padding: 14px 18px; display: flex; align-items: center; gap: 12px; box-shadow: 0 16px 36px rgba(0,0,0,0.25)">
+          <div style="width: 42px; height: 42px; border-radius: 50%; background: #1D2427; color: #5EC1C4; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 .3 1.6 1 2.6 2 3 0-3 .5-5.5.5-8z"></path></svg></div>
+          <div style="display: flex; flex-direction: column">
+            <span style="font-family: 'Sora', sans-serif; font-size: 16px; font-weight: 800">NFPA 72</span>
+            <span style="font-size: 12px; font-weight: 600; color: #4B5563">Norma de diseño</span>
+          </div>
+        </div>
+        <div class="fb-float" style="position: absolute; right: 18px; bottom: -26px; width: 124px; height: 124px; border-radius: 50%; border: 6px solid #5EC1C4; overflow: hidden; background: #283236">
+          <img src="img/tablero-obra.webp" alt="Técnicos de Farber tendiendo cable junto a un tablero de obra" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; display: block">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== CINTA EN MOVIMIENTO ===== -->
+  <div class="fb-marquee" style="background: #5EC1C4; color: #1D2427; overflow: hidden; padding: 18px 0" aria-label="Nuestros servicios">
+    <div class="fb-track" style="gap: 40px; padding-right: 40px; animation-duration: 35s">
+      <span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 40px; font-family: 'Sora', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; white-space: nowrap">Sistemas contra incendio<span style="width: 12px; height: 12px; border-radius: 6px 6px 6px 0; background: #1D2427"></span></span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 40px; font-family: 'Sora', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; white-space: nowrap">Instalaciones eléctricas<span style="width: 12px; height: 12px; border-radius: 6px 6px 6px 0; background: #1D2427"></span></span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 40px; font-family: 'Sora', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; white-space: nowrap">Cámaras de seguridad<span style="width: 12px; height: 12px; border-radius: 6px 6px 6px 0; background: #1D2427"></span></span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 40px; font-family: 'Sora', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; white-space: nowrap">Cableado estructurado<span style="width: 12px; height: 12px; border-radius: 6px 6px 6px 0; background: #1D2427"></span></span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 40px; font-family: 'Sora', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; white-space: nowrap">Aire acondicionado<span style="width: 12px; height: 12px; border-radius: 6px 6px 6px 0; background: #1D2427"></span></span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 40px; font-family: 'Sora', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; white-space: nowrap">Puertas cortafuego<span style="width: 12px; height: 12px; border-radius: 6px 6px 6px 0; background: #1D2427"></span></span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 40px; font-family: 'Sora', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; white-space: nowrap">Señalización<span style="width: 12px; height: 12px; border-radius: 6px 6px 6px 0; background: #1D2427"></span></span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 40px; font-family: 'Sora', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; white-space: nowrap">Remodelación de oficinas<span style="width: 12px; height: 12px; border-radius: 6px 6px 6px 0; background: #1D2427"></span></span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 40px; font-family: 'Sora', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; white-space: nowrap">Sistemas contra incendio<span style="width: 12px; height: 12px; border-radius: 6px 6px 6px 0; background: #1D2427"></span></span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 40px; font-family: 'Sora', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; white-space: nowrap">Instalaciones eléctricas<span style="width: 12px; height: 12px; border-radius: 6px 6px 6px 0; background: #1D2427"></span></span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 40px; font-family: 'Sora', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; white-space: nowrap">Cámaras de seguridad<span style="width: 12px; height: 12px; border-radius: 6px 6px 6px 0; background: #1D2427"></span></span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 40px; font-family: 'Sora', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; white-space: nowrap">Cableado estructurado<span style="width: 12px; height: 12px; border-radius: 6px 6px 6px 0; background: #1D2427"></span></span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 40px; font-family: 'Sora', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; white-space: nowrap">Aire acondicionado<span style="width: 12px; height: 12px; border-radius: 6px 6px 6px 0; background: #1D2427"></span></span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 40px; font-family: 'Sora', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; white-space: nowrap">Puertas cortafuego<span style="width: 12px; height: 12px; border-radius: 6px 6px 6px 0; background: #1D2427"></span></span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 40px; font-family: 'Sora', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; white-space: nowrap">Señalización<span style="width: 12px; height: 12px; border-radius: 6px 6px 6px 0; background: #1D2427"></span></span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 40px; font-family: 'Sora', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; white-space: nowrap">Remodelación de oficinas<span style="width: 12px; height: 12px; border-radius: 6px 6px 6px 0; background: #1D2427"></span></span>
+
+    </div>
+  </div>
+
+  <!-- ===== NOSOTROS ===== -->
+  <section id="nosotros" class="fb-sec" style="padding: 110px 0">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 64px; align-items: center">
+      <div style="position: relative">
+        <div style="border-radius: 32px 32px 32px 0; overflow: hidden; aspect-ratio: 4 / 3.3; background: #E4E8F1">
+          <img src="img/charla-seguridad.webp" alt="Equipo de Farber en una charla de seguridad antes de iniciar trabajos" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block">
+        </div>
+        <div class="fb-float" style="position: absolute; right: -10px; bottom: -28px; background: #1D2427; color: #FFFFFF; border-radius: 22px 22px 22px 0; padding: 20px 24px; max-width: 250px; box-shadow: 0 18px 40px rgba(29,36,39,0.2)">
+          <span style="display: block; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; color: #5EC1C4">PERSONAL CALIFICADO</span>
+          <span style="display: block; margin-top: 6px; font-size: 15px; line-height: 1.45; font-weight: 600">Seguridad en cada obra, desde la charla de inicio hasta la entrega.</span>
+        </div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 20px">
+        <span style="font-size: 13px; font-weight: 800; letter-spacing: 3px; color: #14787C">QUIÉNES SOMOS</span>
+        <h2 style="margin: 0; font-family: 'Sora', sans-serif; font-weight: 800; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.1; letter-spacing: -1px; color: #1D2427; text-wrap: balance">Más de 13 años como aliado técnico de las empresas peruanas</h2>
+        <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #374151">Somos una empresa peruana que atiende al mercado nacional con productos y servicios para todos los rubros: cableado estructurado, detección y extinción contra incendios, instalaciones eléctricas e industriales, cámaras de vigilancia, refrigeración, carpintería y mantenimiento integral.</p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 14px">
+          <div class="fb-card" style="background: #F3F5F9; border-radius: 22px 22px 22px 0; padding: 22px">
+            <h3 style="margin: 0 0 8px 0; font-family: 'Sora', sans-serif; font-size: 18px; font-weight: 700; color: #1D2427">Misión</h3>
+            <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #4B5563">Brindar la atención y el servicio adecuados a los requerimientos más exigentes, con el personal necesario para asegurar la completa satisfacción de nuestros clientes.</p>
+          </div>
+          <div class="fb-card" style="background: #EAF7F7; border-radius: 22px 22px 22px 0; padding: 22px">
+            <h3 style="margin: 0 0 8px 0; font-family: 'Sora', sans-serif; font-size: 18px; font-weight: 700; color: #1D2427">Visión</h3>
+            <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #4B5563">Ser la mejor organización en distribución, servicio, mantenimiento y repuestos en seguridad, electricidad y mantenimiento integral.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="fb-stats" style="max-width: 1200px; margin: 90px auto 0; padding: 0 24px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px">
+      <div style="border-top: 3px solid #5EC1C4; padding-top: 18px">
+        <span class="fb-num" style="display: block; font-family: 'Sora', sans-serif; font-size: 44px; font-weight: 800; color: #1D2427; line-height: 1">+13</span>
+        <span style="display: block; margin-top: 8px; font-size: 15px; color: #4B5563">años en el mercado peruano</span>
+      </div>
+      <div style="border-top: 3px solid #5EC1C4; padding-top: 18px">
+        <span class="fb-num" style="display: block; font-family: 'Sora', sans-serif; font-size: 44px; font-weight: 800; color: #1D2427; line-height: 1">+18</span>
+        <span style="display: block; margin-top: 8px; font-size: 15px; color: #4B5563">empresas que confían en nosotros</span>
+      </div>
+      <div style="border-top: 3px solid #5EC1C4; padding-top: 18px">
+        <span class="fb-num" style="display: block; font-family: 'Sora', sans-serif; font-size: 44px; font-weight: 800; color: #1D2427; line-height: 1">8</span>
+        <span style="display: block; margin-top: 8px; font-size: 15px; color: #4B5563">líneas de servicio especializadas</span>
+      </div>
+      <div style="border-top: 3px solid #5EC1C4; padding-top: 18px">
+        <span class="fb-num" style="display: block; font-family: 'Sora', sans-serif; font-size: 44px; font-weight: 800; color: #1D2427; line-height: 1">NFPA</span>
+        <span style="display: block; margin-top: 8px; font-size: 15px; color: #4B5563">y certificados INDECI</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICIOS ===== -->
+  <section id="servicios" class="fb-sec" style="background: #F3F5F9; padding: 110px 0">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px; margin-bottom: 44px">
+        <div style="display: flex; flex-direction: column; gap: 14px; max-width: 620px">
+          <span style="font-size: 13px; font-weight: 800; letter-spacing: 3px; color: #14787C">NUESTROS SERVICIOS</span>
+          <h2 style="margin: 0; font-family: 'Sora', sans-serif; font-weight: 800; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.1; letter-spacing: -1px; color: #1D2427; text-wrap: balance">Todo lo que tu empresa necesita, con un solo proveedor</h2>
+        </div>
+        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4B5563; max-width: 380px">Diseñamos, instalamos y mantenemos. Servicio preventivo y correctivo para oficinas, locales comerciales e industrias.</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 18px">
+        <div class="fb-card" style="background: #FFFFFF; border-radius: 24px 24px 24px 0; padding: 28px 24px; display: flex; flex-direction: column; gap: 14px">
+          <div style="width: 56px; height: 56px; border-radius: 50%; background: #1D2427; color: #5EC1C4; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 .3 1.6 1 2.6 2 3 0-3 .5-5.5.5-8z"></path></svg></div>
+          <h3 style="margin: 0; font-family: 'Sora', sans-serif; font-size: 19px; font-weight: 700; color: #1D2427">Sistemas contra incendio</h3>
+          <p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #4B5563; flex: 1">Detección, alarma y extinción diseñados bajo la norma NFPA 72.</p>
+          <a href="#contacto" style="font-size: 14px; font-weight: 800; color: #14787C; text-decoration: none">Cotizar →</a>
+        </div>
+        <div class="fb-card" style="background: #FFFFFF; border-radius: 24px 24px 24px 0; padding: 28px 24px; display: flex; flex-direction: column; gap: 14px">
+          <div style="width: 56px; height: 56px; border-radius: 50%; background: #1D2427; color: #5EC1C4; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"></path></svg></div>
+          <h3 style="margin: 0; font-family: 'Sora', sans-serif; font-size: 19px; font-weight: 700; color: #1D2427">Instalaciones eléctricas</h3>
+          <p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #4B5563; flex: 1">Comerciales e industriales: tableros, luminarias, tomas de fuerza y puesta a tierra.</p>
+          <a href="#contacto" style="font-size: 14px; font-weight: 800; color: #14787C; text-decoration: none">Cotizar →</a>
+        </div>
+        <div class="fb-card" style="background: #FFFFFF; border-radius: 24px 24px 24px 0; padding: 28px 24px; display: flex; flex-direction: column; gap: 14px">
+          <div style="width: 56px; height: 56px; border-radius: 50%; background: #1D2427; color: #5EC1C4; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l13-3 2 6-13 3z"></path><path d="M17 9.5l3 1.5"></path><path d="M8 12.5V17H4"></path><path d="M4 14v6"></path></svg></div>
+          <h3 style="margin: 0; font-family: 'Sora', sans-serif; font-size: 19px; font-weight: 700; color: #1D2427">Cámaras de seguridad</h3>
+          <p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #4B5563; flex: 1">Instalación y mantenimiento de sistemas de videovigilancia.</p>
+          <a href="#contacto" style="font-size: 14px; font-weight: 800; color: #14787C; text-decoration: none">Cotizar →</a>
+        </div>
+        <div class="fb-card" style="background: #FFFFFF; border-radius: 24px 24px 24px 0; padding: 28px 24px; display: flex; flex-direction: column; gap: 14px">
+          <div style="width: 56px; height: 56px; border-radius: 50%; background: #1D2427; color: #5EC1C4; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="5" rx="1"></rect><rect x="3" y="16" width="6" height="5" rx="1"></rect><rect x="15" y="16" width="6" height="5" rx="1"></rect><path d="M12 8v4M6 16v-4h12v4"></path></svg></div>
+          <h3 style="margin: 0; font-family: 'Sora', sans-serif; font-size: 19px; font-weight: 700; color: #1D2427">Cableado estructurado</h3>
+          <p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #4B5563; flex: 1">Redes de datos y gabinetes de comunicación ordenados y certificables.</p>
+          <a href="#contacto" style="font-size: 14px; font-weight: 800; color: #14787C; text-decoration: none">Cotizar →</a>
+        </div>
+        <div class="fb-card" style="background: #FFFFFF; border-radius: 24px 24px 24px 0; padding: 28px 24px; display: flex; flex-direction: column; gap: 14px">
+          <div style="width: 56px; height: 56px; border-radius: 50%; background: #1D2427; color: #5EC1C4; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M4.9 7l14.2 10M4.9 17 19.1 7"></path><path d="M9 4l3 2 3-2M9 20l3-2 3 2"></path></svg></div>
+          <h3 style="margin: 0; font-family: 'Sora', sans-serif; font-size: 19px; font-weight: 700; color: #1D2427">Aire acondicionado</h3>
+          <p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #4B5563; flex: 1">Refrigeración: mantenimiento preventivo y correctivo de equipos.</p>
+          <a href="#contacto" style="font-size: 14px; font-weight: 800; color: #14787C; text-decoration: none">Cotizar →</a>
+        </div>
+        <div class="fb-card" style="background: #FFFFFF; border-radius: 24px 24px 24px 0; padding: 28px 24px; display: flex; flex-direction: column; gap: 14px">
+          <div style="width: 56px; height: 56px; border-radius: 50%; background: #1D2427; color: #5EC1C4; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17"></path><path d="M3 21h18"></path><circle cx="15" cy="12" r="1"></circle></svg></div>
+          <h3 style="margin: 0; font-family: 'Sora', sans-serif; font-size: 19px; font-weight: 700; color: #1D2427">Puertas cortafuego</h3>
+          <p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #4B5563; flex: 1">Mantenimiento e inspección para que funcionen cuando más importa.</p>
+          <a href="#contacto" style="font-size: 14px; font-weight: 800; color: #14787C; text-decoration: none">Cotizar →</a>
+        </div>
+        <div class="fb-card" style="background: #FFFFFF; border-radius: 24px 24px 24px 0; padding: 28px 24px; display: flex; flex-direction: column; gap: 14px">
+          <div style="width: 56px; height: 56px; border-radius: 50%; background: #1D2427; color: #5EC1C4; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"></path><path d="M6 20V9l6-5 6 5v11"></path><path d="M10 20v-6h4v6"></path></svg></div>
+          <h3 style="margin: 0; font-family: 'Sora', sans-serif; font-size: 19px; font-weight: 700; color: #1D2427">Señalización y sistemas mecánicos</h3>
+          <p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #4B5563; flex: 1">Demarcación de pisos y estacionamientos, extractores y ductos de ventilación.</p>
+          <a href="#contacto" style="font-size: 14px; font-weight: 800; color: #14787C; text-decoration: none">Cotizar →</a>
+        </div>
+        <div class="fb-card" style="background: #FFFFFF; border-radius: 24px 24px 24px 0; padding: 28px 24px; display: flex; flex-direction: column; gap: 14px">
+          <div style="width: 56px; height: 56px; border-radius: 50%; background: #1D2427; color: #5EC1C4; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="14" rx="1"></rect><path d="M12 4v14M4 11h16M6 18v2M18 18v2"></path></svg></div>
+          <h3 style="margin: 0; font-family: 'Sora', sans-serif; font-size: 19px; font-weight: 700; color: #1D2427">Remodelación y habilitación de oficinas</h3>
+          <p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #4B5563; flex: 1">Falso cielo, carpintería y muebles de melamina a medida para tus espacios.</p>
+          <a href="#contacto" style="font-size: 14px; font-weight: 800; color: #14787C; text-decoration: none">Cotizar →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTRA INCENDIO ===== -->
+  <section id="contra-incendio" class="fb-sec" style="background: #1D2427; color: #FFFFFF; padding: 110px 0; position: relative; overflow: hidden">
+    <div style="position: absolute; left: -200px; top: -200px; width: 520px; height: 520px; border-radius: 50%; border: 2px solid rgba(94,193,196,0.14)"></div>
+    <div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 64px; align-items: center">
+      <div style="display: flex; flex-direction: column; gap: 20px">
+        <span style="font-size: 13px; font-weight: 800; letter-spacing: 3px; color: #5EC1C4">NUESTRA ESPECIALIDAD</span>
+        <h2 style="margin: 0; font-family: 'Sora', sans-serif; font-weight: 800; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.1; letter-spacing: -1px; text-wrap: balance">Sistemas contra incendio, de la ingeniería al certificado</h2>
+        <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #C3CDD0">Diseñamos, instalamos, probamos y mantenemos sistemas de alarma, detección y extinción de incendios, con la documentación técnica que exige la normativa vigente.</p>
+        <ol style="margin: 10px 0 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 12px">
+          <li style="display: flex; gap: 12px; align-items: center; padding: 14px 16px; border-radius: 16px 16px 16px 0; background: #262F33"><span style="font-family: 'Sora', sans-serif; font-size: 15px; font-weight: 800; color: #5EC1C4">01</span><span style="font-size: 15px; font-weight: 600">Ingeniería y diseño</span></li>
+          <li style="display: flex; gap: 12px; align-items: center; padding: 14px 16px; border-radius: 16px 16px 16px 0; background: #262F33"><span style="font-family: 'Sora', sans-serif; font-size: 15px; font-weight: 800; color: #5EC1C4">02</span><span style="font-size: 15px; font-weight: 600">Suministro de equipos</span></li>
+          <li style="display: flex; gap: 12px; align-items: center; padding: 14px 16px; border-radius: 16px 16px 16px 0; background: #262F33"><span style="font-family: 'Sora', sans-serif; font-size: 15px; font-weight: 800; color: #5EC1C4">03</span><span style="font-size: 15px; font-weight: 600">Instalación y supervisión</span></li>
+          <li style="display: flex; gap: 12px; align-items: center; padding: 14px 16px; border-radius: 16px 16px 16px 0; background: #262F33"><span style="font-family: 'Sora', sans-serif; font-size: 15px; font-weight: 800; color: #5EC1C4">04</span><span style="font-size: 15px; font-weight: 600">Inspección y pruebas</span></li>
+          <li style="display: flex; gap: 12px; align-items: center; padding: 14px 16px; border-radius: 16px 16px 16px 0; background: #262F33"><span style="font-family: 'Sora', sans-serif; font-size: 15px; font-weight: 800; color: #5EC1C4">05</span><span style="font-size: 15px; font-weight: 600">Puesta en marcha</span></li>
+          <li style="display: flex; gap: 12px; align-items: center; padding: 14px 16px; border-radius: 16px 16px 16px 0; background: #5EC1C4; color: #1D2427"><span style="font-family: 'Sora', sans-serif; font-size: 15px; font-weight: 800">06</span><span style="font-size: 15px; font-weight: 700">Mantenimiento y certificado INDECI</span></li>
+        </ol>
+      </div>
+      <div style="position: relative">
+        <div class="fb-zoom" style="border-radius: 32px 32px 32px 0; overflow: hidden; aspect-ratio: 4 / 3.4; background: #283236">
+          <img src="img/red-contra-incendio.webp" alt="Red de tuberías y válvulas de un sistema contra incendio" style="width: 100%; height: 100%; object-fit: cover; display: block">
+        </div>
+        <div class="fb-float-2" style="position: absolute; left: -16px; bottom: -24px; width: 136px; height: 136px; border-radius: 68px 68px 68px 0; background: #FFFFFF; color: #1D2427; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; box-shadow: 0 18px 40px rgba(0,0,0,0.3)">
+          <span style="font-family: 'Sora', sans-serif; font-size: 26px; font-weight: 800; line-height: 1">NFPA</span>
+          <span style="font-family: 'Sora', sans-serif; font-size: 26px; font-weight: 800; line-height: 1; color: #14787C">72</span>
+          <span style="font-size: 10.5px; font-weight: 800; letter-spacing: 1px; margin-top: 6px; color: #4B5563">NORMA DE DISEÑO</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROYECTOS ===== -->
+  <section id="proyectos" class="fb-sec" style="padding: 110px 0">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box">
+      <div style="display: flex; flex-direction: column; gap: 14px; margin-bottom: 28px; max-width: 680px">
+        <span style="font-size: 13px; font-weight: 800; letter-spacing: 3px; color: #14787C">PROYECTOS</span>
+        <h2 style="margin: 0; font-family: 'Sora', sans-serif; font-weight: 800; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.1; letter-spacing: -1px; color: #1D2427; text-wrap: balance">Nuestro trabajo en obra</h2>
+      </div>
+      <div class="fb-filters" role="group" aria-label="Filtrar proyectos" style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 30px">
+        <button type="button" class="fb-filter is-active" data-filter="todos" aria-pressed="true">Todos</button>
+<button type="button" class="fb-filter" data-filter="incendio" aria-pressed="false">Contra incendio</button>
+<button type="button" class="fb-filter" data-filter="electrico" aria-pressed="false">Eléctricas</button>
+<button type="button" class="fb-filter" data-filter="mantenimiento" aria-pressed="false">Mantenimiento</button>
+<button type="button" class="fb-filter" data-filter="obras" aria-pressed="false">Obras y habilitación</button>
+
+      </div>
+      <div class="fb-gal" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 18px">
+        <figure class="fb-zoom fb-card" data-cat="incendio" style="margin: 0; position: relative; border-radius: 24px 24px 24px 0; overflow: hidden; aspect-ratio: 4 / 3.2; background: #E4E8F1"><img src="img/detectores.webp" alt="Técnicos de Farber instalando un detector de incendio" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block"><figcaption style="position: absolute; left: 12px; right: 12px; bottom: 12px; background: rgba(29,36,39,0.9); color: #FFFFFF; border-radius: 16px 16px 16px 0; padding: 12px 16px; display: flex; flex-direction: column; gap: 3px"><span style="font-size: 11px; font-weight: 800; letter-spacing: 1.5px; color: #5EC1C4">CONTRA INCENDIO</span><span style="font-size: 15px; font-weight: 700">Instalación de detectores</span></figcaption></figure>
+<figure class="fb-zoom fb-card" data-cat="incendio" style="margin: 0; position: relative; border-radius: 24px 24px 24px 0; overflow: hidden; aspect-ratio: 4 / 3.2; background: #E4E8F1"><img src="img/red-contra-incendio.webp" alt="Red de tuberías y válvulas contra incendio" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block"><figcaption style="position: absolute; left: 12px; right: 12px; bottom: 12px; background: rgba(29,36,39,0.9); color: #FFFFFF; border-radius: 16px 16px 16px 0; padding: 12px 16px; display: flex; flex-direction: column; gap: 3px"><span style="font-size: 11px; font-weight: 800; letter-spacing: 1.5px; color: #5EC1C4">CONTRA INCENDIO</span><span style="font-size: 15px; font-weight: 700">Red y válvulas contra incendio</span></figcaption></figure>
+<figure class="fb-zoom fb-card" data-cat="incendio" style="margin: 0; position: relative; border-radius: 24px 24px 24px 0; overflow: hidden; aspect-ratio: 4 / 3.2; background: #E4E8F1"><img src="img/cuarto-de-bombas.webp" alt="Técnico de Farber en un cuarto de bombas contra incendio" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block"><figcaption style="position: absolute; left: 12px; right: 12px; bottom: 12px; background: rgba(29,36,39,0.9); color: #FFFFFF; border-radius: 16px 16px 16px 0; padding: 12px 16px; display: flex; flex-direction: column; gap: 3px"><span style="font-size: 11px; font-weight: 800; letter-spacing: 1.5px; color: #5EC1C4">CONTRA INCENDIO</span><span style="font-size: 15px; font-weight: 700">Cuarto de bombas</span></figcaption></figure>
+<figure class="fb-zoom fb-card" data-cat="electrico" style="margin: 0; position: relative; border-radius: 24px 24px 24px 0; overflow: hidden; aspect-ratio: 4 / 3.2; background: #E4E8F1"><img src="img/tablero-electrico.webp" alt="Técnico de Farber trabajando en un tablero eléctrico" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block"><figcaption style="position: absolute; left: 12px; right: 12px; bottom: 12px; background: rgba(29,36,39,0.9); color: #FFFFFF; border-radius: 16px 16px 16px 0; padding: 12px 16px; display: flex; flex-direction: column; gap: 3px"><span style="font-size: 11px; font-weight: 800; letter-spacing: 1.5px; color: #5EC1C4">ELÉCTRICAS</span><span style="font-size: 15px; font-weight: 700">Mantenimiento de tableros</span></figcaption></figure>
+<figure class="fb-zoom fb-card" data-cat="electrico" style="margin: 0; position: relative; border-radius: 24px 24px 24px 0; overflow: hidden; aspect-ratio: 4 / 3.2; background: #E4E8F1"><img src="img/tablero-obra.webp" alt="Técnicos de Farber tendiendo cable junto a un tablero de obra" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block"><figcaption style="position: absolute; left: 12px; right: 12px; bottom: 12px; background: rgba(29,36,39,0.9); color: #FFFFFF; border-radius: 16px 16px 16px 0; padding: 12px 16px; display: flex; flex-direction: column; gap: 3px"><span style="font-size: 11px; font-weight: 800; letter-spacing: 1.5px; color: #5EC1C4">ELÉCTRICAS</span><span style="font-size: 15px; font-weight: 700">Tendido de cable en obra</span></figcaption></figure>
+<figure class="fb-zoom fb-card" data-cat="mantenimiento" style="margin: 0; position: relative; border-radius: 24px 24px 24px 0; overflow: hidden; aspect-ratio: 4 / 3.2; background: #E4E8F1"><img src="img/aire-acondicionado.webp" alt="Técnico de Farber limpiando una unidad condensadora" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block"><figcaption style="position: absolute; left: 12px; right: 12px; bottom: 12px; background: rgba(29,36,39,0.9); color: #FFFFFF; border-radius: 16px 16px 16px 0; padding: 12px 16px; display: flex; flex-direction: column; gap: 3px"><span style="font-size: 11px; font-weight: 800; letter-spacing: 1.5px; color: #5EC1C4">MANTENIMIENTO</span><span style="font-size: 15px; font-weight: 700">Aire acondicionado</span></figcaption></figure>
+<figure class="fb-zoom fb-card" data-cat="mantenimiento" style="margin: 0; position: relative; border-radius: 24px 24px 24px 0; overflow: hidden; aspect-ratio: 4 / 3.2; background: #E4E8F1"><img src="img/ventilacion.webp" alt="Técnico de Farber dando mantenimiento a un ducto de ventilación" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block"><figcaption style="position: absolute; left: 12px; right: 12px; bottom: 12px; background: rgba(29,36,39,0.9); color: #FFFFFF; border-radius: 16px 16px 16px 0; padding: 12px 16px; display: flex; flex-direction: column; gap: 3px"><span style="font-size: 11px; font-weight: 800; letter-spacing: 1.5px; color: #5EC1C4">MANTENIMIENTO</span><span style="font-size: 15px; font-weight: 700">Extractores y ventilación</span></figcaption></figure>
+<figure class="fb-zoom fb-card" data-cat="mantenimiento" style="margin: 0; position: relative; border-radius: 24px 24px 24px 0; overflow: hidden; aspect-ratio: 4 / 3.2; background: #E4E8F1"><img src="img/senalizacion.webp" alt="Técnico de Farber pintando la demarcación de un piso" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block"><figcaption style="position: absolute; left: 12px; right: 12px; bottom: 12px; background: rgba(29,36,39,0.9); color: #FFFFFF; border-radius: 16px 16px 16px 0; padding: 12px 16px; display: flex; flex-direction: column; gap: 3px"><span style="font-size: 11px; font-weight: 800; letter-spacing: 1.5px; color: #5EC1C4">MANTENIMIENTO</span><span style="font-size: 15px; font-weight: 700">Señalización de pisos</span></figcaption></figure>
+<figure class="fb-zoom fb-card" data-cat="mantenimiento" style="margin: 0; position: relative; border-radius: 24px 24px 24px 0; overflow: hidden; aspect-ratio: 4 / 3.2; background: #E4E8F1"><img src="img/cortina-metalica.webp" alt="Técnicos de Farber dando mantenimiento a una cortina metálica" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block"><figcaption style="position: absolute; left: 12px; right: 12px; bottom: 12px; background: rgba(29,36,39,0.9); color: #FFFFFF; border-radius: 16px 16px 16px 0; padding: 12px 16px; display: flex; flex-direction: column; gap: 3px"><span style="font-size: 11px; font-weight: 800; letter-spacing: 1.5px; color: #5EC1C4">MANTENIMIENTO</span><span style="font-size: 15px; font-weight: 700">Cortinas metálicas</span></figcaption></figure>
+<figure class="fb-zoom fb-card" data-cat="obras" style="margin: 0; position: relative; border-radius: 24px 24px 24px 0; overflow: hidden; aspect-ratio: 4 / 3.2; background: #E4E8F1"><img src="img/habilitacion-oficinas.webp" alt="Técnicos de Farber instalando falso cielo y mobiliario" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block"><figcaption style="position: absolute; left: 12px; right: 12px; bottom: 12px; background: rgba(29,36,39,0.9); color: #FFFFFF; border-radius: 16px 16px 16px 0; padding: 12px 16px; display: flex; flex-direction: column; gap: 3px"><span style="font-size: 11px; font-weight: 800; letter-spacing: 1.5px; color: #5EC1C4">OBRAS Y HABILITACIÓN</span><span style="font-size: 15px; font-weight: 700">Habilitación de oficinas</span></figcaption></figure>
+<figure class="fb-zoom fb-card" data-cat="obras" style="margin: 0; position: relative; border-radius: 24px 24px 24px 0; overflow: hidden; aspect-ratio: 4 / 3.2; background: #E4E8F1"><img src="img/senaletica.webp" alt="Técnicos de Farber instalando señalética en una oficina" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block"><figcaption style="position: absolute; left: 12px; right: 12px; bottom: 12px; background: rgba(29,36,39,0.9); color: #FFFFFF; border-radius: 16px 16px 16px 0; padding: 12px 16px; display: flex; flex-direction: column; gap: 3px"><span style="font-size: 11px; font-weight: 800; letter-spacing: 1.5px; color: #5EC1C4">OBRAS Y HABILITACIÓN</span><span style="font-size: 15px; font-weight: 700">Instalación de señalética</span></figcaption></figure>
+<figure class="fb-zoom fb-card" data-cat="obras" style="margin: 0; position: relative; border-radius: 24px 24px 24px 0; overflow: hidden; aspect-ratio: 4 / 3.2; background: #E4E8F1"><img src="img/coberturas.webp" alt="Técnicos de Farber trabajando sobre una cobertura metálica" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block"><figcaption style="position: absolute; left: 12px; right: 12px; bottom: 12px; background: rgba(29,36,39,0.9); color: #FFFFFF; border-radius: 16px 16px 16px 0; padding: 12px 16px; display: flex; flex-direction: column; gap: 3px"><span style="font-size: 11px; font-weight: 800; letter-spacing: 1.5px; color: #5EC1C4">OBRAS Y HABILITACIÓN</span><span style="font-size: 15px; font-weight: 700">Trabajos en coberturas</span></figcaption></figure>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CLIENTES (en movimiento) ===== -->
+  <section id="clientes" class="fb-sec" style="background: #F3F5F9; padding: 100px 0">
+    <div style="max-width: 1200px; margin: 0 auto 40px; padding: 0 24px; box-sizing: border-box; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 14px">
+      <span style="font-size: 13px; font-weight: 800; letter-spacing: 3px; color: #14787C">CLIENTES</span>
+      <h2 style="margin: 0; font-family: 'Sora', sans-serif; font-weight: 800; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.1; letter-spacing: -1px; color: #1D2427; text-wrap: balance">Empresas que confían en nosotros</h2>
+    </div>
+    <div class="fb-marquee" style="overflow: hidden; display: flex; flex-direction: column; gap: 14px">
+      <div class="fb-track" style="gap: 14px; padding-right: 14px">
+        <span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #FFFFFF; border: 1px solid #DCE1EB; color: #1D2427; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>TRAVEL SEGURITY</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #FFFFFF; border: 1px solid #DCE1EB; color: #1D2427; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>VIAJES SECURITY</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #FFFFFF; border: 1px solid #DCE1EB; color: #1D2427; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>CONSTRUCTORA RIPCONCIV</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #FFFFFF; border: 1px solid #DCE1EB; color: #1D2427; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>NOVUM SOLAR S.A.C</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #FFFFFF; border: 1px solid #DCE1EB; color: #1D2427; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>Napoléon Haute Pâtisserie</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #FFFFFF; border: 1px solid #DCE1EB; color: #1D2427; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>LAB NUTRITION</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #FFFFFF; border: 1px solid #DCE1EB; color: #1D2427; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>SERVICIOS MINERIA INC. SUCURSAL DEL PERÚ</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #FFFFFF; border: 1px solid #DCE1EB; color: #1D2427; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>MARCO MARKETING CONSULTANTS PERU S.A.C</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #FFFFFF; border: 1px solid #DCE1EB; color: #1D2427; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>CONSULTORIA &amp; CONSTRUCCION GRUPO PERGOLA S.A.C</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #FFFFFF; border: 1px solid #DCE1EB; color: #1D2427; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>TRAVEL SEGURITY</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #FFFFFF; border: 1px solid #DCE1EB; color: #1D2427; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>VIAJES SECURITY</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #FFFFFF; border: 1px solid #DCE1EB; color: #1D2427; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>CONSTRUCTORA RIPCONCIV</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #FFFFFF; border: 1px solid #DCE1EB; color: #1D2427; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>NOVUM SOLAR S.A.C</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #FFFFFF; border: 1px solid #DCE1EB; color: #1D2427; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>Napoléon Haute Pâtisserie</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #FFFFFF; border: 1px solid #DCE1EB; color: #1D2427; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>LAB NUTRITION</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #FFFFFF; border: 1px solid #DCE1EB; color: #1D2427; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>SERVICIOS MINERIA INC. SUCURSAL DEL PERÚ</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #FFFFFF; border: 1px solid #DCE1EB; color: #1D2427; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>MARCO MARKETING CONSULTANTS PERU S.A.C</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #FFFFFF; border: 1px solid #DCE1EB; color: #1D2427; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>CONSULTORIA &amp; CONSTRUCCION GRUPO PERGOLA S.A.C</span>
+
+      </div>
+      <div class="fb-track" style="gap: 14px; padding-right: 14px; animation-direction: reverse; animation-duration: 50s">
+        <span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #1D2427; color: #FFFFFF; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>SUPERCONCRETO DEL PERU S.A.C</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #1D2427; color: #FFFFFF; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>INTERGLOBO PERÚ S.A.C</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #1D2427; color: #FFFFFF; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>FARIDE ALGODÓN DEL PERU S.R.L</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #1D2427; color: #FFFFFF; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>GESTIÓN EMPRESARIAL DE PROYECTOS SINERGIA</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #1D2427; color: #FFFFFF; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>SETOURS HANDCRAFTED JOURNEYS</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #1D2427; color: #FFFFFF; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>CINE COLOR PERU</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #1D2427; color: #FFFFFF; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>CONPAC S.A</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #1D2427; color: #FFFFFF; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>RJHM SAC</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #1D2427; color: #FFFFFF; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>CHICAMA MINING COMPAÑÍA MINERA</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #1D2427; color: #FFFFFF; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>SUPERCONCRETO DEL PERU S.A.C</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #1D2427; color: #FFFFFF; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>INTERGLOBO PERÚ S.A.C</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #1D2427; color: #FFFFFF; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>FARIDE ALGODÓN DEL PERU S.R.L</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #1D2427; color: #FFFFFF; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>GESTIÓN EMPRESARIAL DE PROYECTOS SINERGIA</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #1D2427; color: #FFFFFF; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>SETOURS HANDCRAFTED JOURNEYS</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #1D2427; color: #FFFFFF; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>CINE COLOR PERU</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #1D2427; color: #FFFFFF; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>CONPAC S.A</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #1D2427; color: #FFFFFF; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>RJHM SAC</span>
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 18px 18px 18px 0; background: #1D2427; color: #FFFFFF; font-size: 15px; font-weight: 800; white-space: nowrap"><span style="width: 10px; height: 10px; border-radius: 5px 5px 5px 0; background: #5EC1C4"></span>CHICAMA MINING COMPAÑÍA MINERA</span>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PREGUNTAS FRECUENTES ===== -->
+  <section id="preguntas" class="fb-sec" style="padding: 110px 0">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 56px; align-items: start">
+      <div style="display: flex; flex-direction: column; gap: 18px">
+        <span style="font-size: 13px; font-weight: 800; letter-spacing: 3px; color: #14787C">PREGUNTAS FRECUENTES</span>
+        <h2 style="margin: 0; font-family: 'Sora', sans-serif; font-weight: 800; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.1; letter-spacing: -1px; color: #1D2427; text-wrap: balance">Resolvemos tus dudas</h2>
+        <p style="margin: 0; font-size: 16px; line-height: 1.65; color: #4B5563">¿No encuentras lo que buscas? Escríbenos y un especialista te responde.</p>
+        <a class="fb-btn" href="https://wa.me/51980133011?text=Hola%20Farber%2C%20tengo%20una%20consulta" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 16px 16px 16px 0; background: #1D2427; color: #FFFFFF; text-decoration: none; font-size: 15px; font-weight: 700">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5EC1C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"></path></svg>
+          Consultar por WhatsApp
+        </a>
+      </div>
+      <div style="border-top: 1px solid #DCE1EB">
+        <details class="fb-faq" open style="border-bottom: 1px solid #DCE1EB"><summary style="min-height: 44px; padding: 22px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; cursor: pointer; font-family: 'Sora', sans-serif; font-size: 17px; font-weight: 700; color: #1D2427"><span>¿Qué servicios ofrecen?</span><span class="fb-sign" aria-hidden="true"></span></summary><p style="margin: 0 0 22px 0; font-size: 15.5px; line-height: 1.7; color: #4B5563; max-width: 640px">Sistemas contra incendio, instalaciones eléctricas comerciales e industriales, cámaras de seguridad, cableado estructurado, aire acondicionado, puertas cortafuego, señalización, sistemas mecánicos y remodelación de oficinas.</p></details>
+<details class="fb-faq" style="border-bottom: 1px solid #DCE1EB"><summary style="min-height: 44px; padding: 22px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; cursor: pointer; font-family: 'Sora', sans-serif; font-size: 17px; font-weight: 700; color: #1D2427"><span>¿Bajo qué norma diseñan los sistemas contra incendio?</span><span class="fb-sign" aria-hidden="true"></span></summary><p style="margin: 0 0 22px 0; font-size: 15.5px; line-height: 1.7; color: #4B5563; max-width: 640px">La ingeniería y el diseño de alarmas de incendio y señalización se realizan bajo la norma NFPA 72.</p></details>
+<details class="fb-faq" style="border-bottom: 1px solid #DCE1EB"><summary style="min-height: 44px; padding: 22px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; cursor: pointer; font-family: 'Sora', sans-serif; font-size: 17px; font-weight: 700; color: #1D2427"><span>¿Entregan los certificados que exige INDECI?</span><span class="fb-sign" aria-hidden="true"></span></summary><p style="margin: 0 0 22px 0; font-size: 15.5px; line-height: 1.7; color: #4B5563; max-width: 640px">Sí. Tras las pruebas y el mantenimiento de los sistemas entregamos los certificados exigidos por INDECI.</p></details>
+<details class="fb-faq" style="border-bottom: 1px solid #DCE1EB"><summary style="min-height: 44px; padding: 22px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; cursor: pointer; font-family: 'Sora', sans-serif; font-size: 17px; font-weight: 700; color: #1D2427"><span>¿Hacen mantenimiento preventivo y correctivo?</span><span class="fb-sign" aria-hidden="true"></span></summary><p style="margin: 0 0 22px 0; font-size: 15.5px; line-height: 1.7; color: #4B5563; max-width: 640px">Sí, realizamos mantenimiento preventivo y correctivo de sistemas contra incendio, redes eléctricas, aire acondicionado, puertas cortafuego, computadoras y gabinetes de comunicación.</p></details>
+<details class="fb-faq" style="border-bottom: 1px solid #DCE1EB"><summary style="min-height: 44px; padding: 22px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; cursor: pointer; font-family: 'Sora', sans-serif; font-size: 17px; font-weight: 700; color: #1D2427"><span>¿Atienden fuera de Lima?</span><span class="fb-sign" aria-hidden="true"></span></summary><p style="margin: 0 0 22px 0; font-size: 15.5px; line-height: 1.7; color: #4B5563; max-width: 640px">Atendemos al mercado nacional. Escríbenos con la ubicación de tu proyecto y coordinamos la visita.</p></details>
+<details class="fb-faq" style="border-bottom: 1px solid #DCE1EB"><summary style="min-height: 44px; padding: 22px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; cursor: pointer; font-family: 'Sora', sans-serif; font-size: 17px; font-weight: 700; color: #1D2427"><span>¿Cómo solicito una cotización?</span><span class="fb-sign" aria-hidden="true"></span></summary><p style="margin: 0 0 22px 0; font-size: 15.5px; line-height: 1.7; color: #4B5563; max-width: 640px">Completa el formulario de esta página, escríbenos por WhatsApp al 980 133 011 o envíanos un correo a farberventas@gmail.com.</p></details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section id="contacto" class="fb-sec" style="background: #1D2427; color: #FFFFFF; padding: 110px 0; position: relative; overflow: hidden">
+    <div style="position: absolute; right: -160px; bottom: -160px; width: 480px; height: 480px; border-radius: 50%; border: 2px solid rgba(94,193,196,0.16)"></div>
+    <div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 56px; align-items: start">
+      <div style="display: flex; flex-direction: column; gap: 20px">
+        <span style="font-size: 13px; font-weight: 800; letter-spacing: 3px; color: #5EC1C4">CONTACTO</span>
+        <h2 style="margin: 0; font-family: 'Sora', sans-serif; font-weight: 800; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.1; letter-spacing: -1px; text-wrap: balance">Hablemos de tu próximo proyecto</h2>
+        <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #C3CDD0">Cuéntanos qué necesitas y te enviamos una propuesta. Cotizamos, diseñamos y ejecutamos con personal calificado.</p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 14px; margin-top: 8px">
+          <a class="fb-card" href="tel:+51980133011" style="display: flex; gap: 14px; align-items: flex-start; padding: 18px; border-radius: 20px 20px 20px 0; background: #262F33; color: #FFFFFF; text-decoration: none">
+            <span style="width: 42px; height: 42px; flex-shrink: 0; border-radius: 50%; background: #5EC1C4; color: #1D2427; display: flex; align-items: center; justify-content: center"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg></span>
+            <span style="display: flex; flex-direction: column; gap: 3px"><span style="font-size: 11px; font-weight: 800; letter-spacing: 2px; color: #5EC1C4">TELÉFONOS</span><span style="font-size: 15px; font-weight: 600; line-height: 1.5">+51 980 133 011<br>+51 949 132 487</span></span>
+          </a>
+          <a class="fb-card" href="mailto:farberventas@gmail.com" style="display: flex; gap: 14px; align-items: flex-start; padding: 18px; border-radius: 20px 20px 20px 0; background: #262F33; color: #FFFFFF; text-decoration: none">
+            <span style="width: 42px; height: 42px; flex-shrink: 0; border-radius: 50%; background: #5EC1C4; color: #1D2427; display: flex; align-items: center; justify-content: center"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg></span>
+            <span style="display: flex; flex-direction: column; gap: 3px; min-width: 0"><span style="font-size: 11px; font-weight: 800; letter-spacing: 2px; color: #5EC1C4">CORREO</span><span style="font-size: 13.5px; font-weight: 600; line-height: 1.5; overflow-wrap: anywhere">farberventas@gmail.com</span></span>
+          </a>
+          <a class="fb-card" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+Octavio+Paz+285+Surquillo+Lima" style="display: flex; gap: 14px; align-items: flex-start; padding: 18px; border-radius: 20px 20px 20px 0; background: #262F33; color: #FFFFFF; text-decoration: none">
+            <span style="width: 42px; height: 42px; flex-shrink: 0; border-radius: 50%; background: #5EC1C4; color: #1D2427; display: flex; align-items: center; justify-content: center"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
+            <span style="display: flex; flex-direction: column; gap: 3px"><span style="font-size: 11px; font-weight: 800; letter-spacing: 2px; color: #5EC1C4">DIRECCIÓN · VER MAPA</span><span style="font-size: 15px; font-weight: 600; line-height: 1.5">Calle Octavio Paz 285, Of. 302<br>Urb. La Calera de la Merced, Surquillo</span></span>
+          </a>
+          <a class="fb-card" href="https://wa.me/51980133011?text=Hola%20Farber%2C%20quisiera%20una%20cotizaci%C3%B3n" style="display: flex; gap: 14px; align-items: flex-start; padding: 18px; border-radius: 20px 20px 20px 0; background: #5EC1C4; color: #1D2427; text-decoration: none">
+            <span style="width: 42px; height: 42px; flex-shrink: 0; border-radius: 50%; background: #1D2427; color: #5EC1C4; display: flex; align-items: center; justify-content: center"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"></path></svg></span>
+            <span style="display: flex; flex-direction: column; gap: 3px"><span style="font-size: 11px; font-weight: 800; letter-spacing: 2px">WHATSAPP</span><span style="font-size: 15px; font-weight: 700; line-height: 1.5">Escríbenos ahora<br>respuesta directa</span></span>
+          </a>
+        </div>
+      </div>
+
+      <div class="fb-form" style="background: #FFFFFF; color: #1D2427; border-radius: 32px 32px 32px 0; padding: 36px 32px; box-sizing: border-box; box-shadow: 0 24px 60px rgba(0,0,0,0.3)">
+        
+          <form id="fb-form" style="display: flex; flex-direction: column; gap: 16px">
+            <h3 style="margin: 0 0 4px 0; font-family: 'Sora', sans-serif; font-size: 24px; font-weight: 800">Solicita tu cotización</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 14px">
+              <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 700; color: #374151">Nombre y apellido
+                <input type="text" name="nombre" required autocomplete="name" style="min-height: 46px; padding: 0 14px; border-radius: 12px; border: 1.5px solid #CBD2DC; font-size: 15px; color: #1D2427; background: #FFFFFF">
+              </label>
+              <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 700; color: #374151">Empresa
+                <input type="text" name="empresa" autocomplete="organization" style="min-height: 46px; padding: 0 14px; border-radius: 12px; border: 1.5px solid #CBD2DC; font-size: 15px; color: #1D2427; background: #FFFFFF">
+              </label>
+              <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 700; color: #374151">Teléfono
+                <input type="tel" name="telefono" required autocomplete="tel" style="min-height: 46px; padding: 0 14px; border-radius: 12px; border: 1.5px solid #CBD2DC; font-size: 15px; color: #1D2427; background: #FFFFFF">
+              </label>
+              <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 700; color: #374151">Correo
+                <input type="email" name="correo" autocomplete="email" style="min-height: 46px; padding: 0 14px; border-radius: 12px; border: 1.5px solid #CBD2DC; font-size: 15px; color: #1D2427; background: #FFFFFF">
+              </label>
+            </div>
+            <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 700; color: #374151">Servicio de interés
+              <select name="servicio" style="min-height: 46px; padding: 0 12px; border-radius: 12px; border: 1.5px solid #CBD2DC; font-size: 15px; color: #1D2427; background: #FFFFFF">
+                <option>Sistemas contra incendio</option>
+                <option>Instalaciones eléctricas</option>
+                <option>Cámaras de seguridad</option>
+                <option>Cableado estructurado</option>
+                <option>Aire acondicionado</option>
+                <option>Puertas cortafuego</option>
+                <option>Señalización y sistemas mecánicos</option>
+                <option>Remodelación de oficinas</option>
+                <option>Otro</option>
+              </select>
+            </label>
+            <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 700; color: #374151">Cuéntanos tu proyecto
+              <textarea name="mensaje" rows="4" style="padding: 12px 14px; border-radius: 12px; border: 1.5px solid #CBD2DC; font-size: 15px; color: #1D2427; background: #FFFFFF; resize: vertical"></textarea>
+            </label>
+            <button class="fb-btn" type="submit" style="min-height: 52px; border: 0; border-radius: 16px 16px 16px 0; background: #1D2427; color: #FFFFFF; font-size: 16px; font-weight: 800; cursor: pointer">Enviar solicitud</button>
+            <span style="font-size: 12.5px; color: #4B5563">Al enviar se abrirá WhatsApp con tu solicitud lista para mandar.</span>
+          </form>
+        
+        
+          <div id="fb-thanks" hidden style="display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding: 20px 0">
+            <span style="width: 60px; height: 60px; border-radius: 50%; background: #5EC1C4; color: #1D2427; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span>
+            <h3 style="margin: 0; font-family: 'Sora', sans-serif; font-size: 26px; font-weight: 800">¡Gracias por escribirnos!</h3>
+            <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4B5563">Abrimos WhatsApp con tu solicitud lista para enviar. Si no se abrió, escríbenos al 980 133 011 o a farberventas@gmail.com.</p>
+            <button type="button" id="fb-again" style="min-height: 44px; padding: 10px 18px; border-radius: 999px; border: 2px solid #DCE1EB; background: #FFFFFF; color: #1D2427; font-size: 14px; font-weight: 700; cursor: pointer">Enviar otra solicitud</button>
+          </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PIE ===== -->
+  <footer style="background: #161B1D; color: #C3CDD0; padding: 64px 0 28px">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 36px">
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <img src="img/logo-blanco.png" alt="Farber Multiservicios" style="width: 104px; height: auto; display: block">
+        <p style="margin: 0; font-size: 14px; line-height: 1.6">Soluciones integrales en seguridad, electricidad y mantenimiento para empresas de todos los rubros.</p>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px">
+        <span style="font-size: 12px; font-weight: 800; letter-spacing: 2px; color: #5EC1C4">SERVICIOS</span>
+        <a href="#contra-incendio" style="color: #C3CDD0; text-decoration: none; font-size: 14px; padding: 2px 0">Sistemas contra incendio</a>
+        <a href="#servicios" style="color: #C3CDD0; text-decoration: none; font-size: 14px; padding: 2px 0">Instalaciones eléctricas</a>
+        <a href="#servicios" style="color: #C3CDD0; text-decoration: none; font-size: 14px; padding: 2px 0">Cámaras de seguridad</a>
+        <a href="#servicios" style="color: #C3CDD0; text-decoration: none; font-size: 14px; padding: 2px 0">Mantenimiento integral</a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px">
+        <span style="font-size: 12px; font-weight: 800; letter-spacing: 2px; color: #5EC1C4">EMPRESA</span>
+        <a href="#nosotros" style="color: #C3CDD0; text-decoration: none; font-size: 14px; padding: 2px 0">Quiénes somos</a>
+        <a href="#proyectos" style="color: #C3CDD0; text-decoration: none; font-size: 14px; padding: 2px 0">Proyectos</a>
+        <a href="#clientes" style="color: #C3CDD0; text-decoration: none; font-size: 14px; padding: 2px 0">Clientes</a>
+        <a href="#preguntas" style="color: #C3CDD0; text-decoration: none; font-size: 14px; padding: 2px 0">Preguntas frecuentes</a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px">
+        <span style="font-size: 12px; font-weight: 800; letter-spacing: 2px; color: #5EC1C4">CONTACTO</span>
+        <span style="font-size: 14px; line-height: 1.6">+51 980 133 011 · +51 949 132 487</span>
+        <span style="font-size: 14px">farberventas@gmail.com</span>
+        <span style="font-size: 14px; line-height: 1.6">Calle Octavio Paz 285, Of. 302, Surquillo, Lima</span>
+      </div>
+    </div>
+    <div style="max-width: 1200px; margin: 48px auto 0; padding: 22px 24px 0; box-sizing: border-box; border-top: 1px solid #2C3539; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; font-size: 13px">
+      <span>© 2026 Multiservicios Farber E.I.R.L. · RUC 20551030033</span>
+      <a href="#inicio" style="color: #5EC1C4; text-decoration: none; font-weight: 700">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <!-- ===== BOTÓN FLOTANTE WHATSAPP ===== -->
+  <a class="fb-pulse" href="https://wa.me/51980133011?text=Hola%20Farber%2C%20quisiera%20una%20cotizaci%C3%B3n" aria-label="Escríbenos por WhatsApp" style="position: fixed; right: 22px; bottom: 22px; z-index: 20; width: 62px; height: 62px; border-radius: 50%; background: #5EC1C4; color: #1D2427; display: flex; align-items: center; justify-content: center; text-decoration: none">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"></path></svg>
+  </a>
+</div>
+<script>
+(function () {
+  // Menú en celular
+  var burger = document.getElementById('fb-burger');
+  var menu = document.getElementById('fb-menu');
+  function setMenu(open) {
+    menu.hidden = !open;
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+  }
+  burger.addEventListener('click', function () { setMenu(menu.hidden); });
+  menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+  window.addEventListener('resize', function () { if (window.innerWidth > 900) setMenu(false); });
+
+  // Filtro de proyectos
+  var botones = document.querySelectorAll('.fb-filter');
+  var fotos = document.querySelectorAll('#proyectos figure[data-cat]');
+  botones.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.getAttribute('data-filter');
+      botones.forEach(function (x) { x.classList.toggle('is-active', x === b); x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      fotos.forEach(function (fig) { fig.hidden = !(f === 'todos' || fig.getAttribute('data-cat') === f); });
+    });
+  });
+
+  // Formulario -> WhatsApp
+  var form = document.getElementById('fb-form');
+  var gracias = document.getElementById('fb-thanks');
+  if (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var d = new FormData(form);
+      var lineas = [
+        'Hola Farber, quisiera una cotización.',
+        'Nombre: ' + (d.get('nombre') || ''),
+        d.get('empresa') ? 'Empresa: ' + d.get('empresa') : '',
+        'Teléfono: ' + (d.get('telefono') || ''),
+        d.get('correo') ? 'Correo: ' + d.get('correo') : '',
+        'Servicio: ' + (d.get('servicio') || ''),
+        d.get('mensaje') ? 'Detalle: ' + d.get('mensaje') : ''
+      ].filter(Boolean);
+      window.open('https://wa.me/51980133011?text=' + encodeURIComponent(lineas.join('\n')), '_blank', 'noopener');
+      form.hidden = true;
+      gracias.hidden = false;
+    });
+    document.getElementById('fb-again').addEventListener('click', function () {
+      form.reset(); form.hidden = false; gracias.hidden = true;
+    });
+  }
+})();
+</script>
+</body>
+</html>
